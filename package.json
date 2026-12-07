@@ -22,8 +22,8 @@
   ],
   "scripts": {
     "build": "rm -rf dist && tsc -b tsconfig.json --force",
-    "test": "pnpm build && node --test test/**/*.test.mjs",
-    "prepublishOnly": "pnpm build && pnpm test"
+    "test": "npm run build && node --test test/**/*.test.mjs",
+    "prepublishOnly": "npm test"
   },
   "keywords": [
     "civic-tech",
